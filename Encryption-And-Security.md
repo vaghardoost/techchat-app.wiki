@@ -53,3 +53,17 @@ here explained about how protocol works step by step
 5. build "certification" of DataPack("optional" contain DataPack Secret Key)
 6. encrypt certification by "AES" for Server(3nd index of array) in "security setup" generate key between server and client
 7. emit Data To Server (then server decrypt certification for redirect to clients)
+
+**example certification of service to client**
+
+```
+{
+  "keys":{
+    "key": "LY5z2FoSvXsjCVlUI71zTTyQt3blEmumXwmt5vEbMhk=",
+    "iv": "CFhtz1Z3bvun+NYayov63g=="
+  },
+  "destination": {
+    "clients": [1000016,1000032,1000064]
+  }
+}
+```
