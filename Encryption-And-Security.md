@@ -58,7 +58,7 @@ here explained about how protocol works step by step
 
 ```
 {
-  "keys":{
+  "secret":{
     "key": "LY5z2FoSvXsjCVlUI71zTTyQt3blEmumXwmt5vEbMhk=",
     "iv": "CFhtz1Z3bvun+NYayov63g=="
   },
