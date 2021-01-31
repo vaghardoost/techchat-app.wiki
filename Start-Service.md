@@ -38,7 +38,7 @@ if id and token was true then server request back
   result: true,
   message: 'connect to service successful',
   content: {
-    id: 100003,
+    id: 100001,
     token: '0b25b8cd85685185a6ae08a0b555d52fd56c6babc8d39c7910',
     email: 'example@mailserver.com',
     description: 'this is new lego service',
