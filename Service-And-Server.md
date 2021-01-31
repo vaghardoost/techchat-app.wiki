@@ -38,3 +38,5 @@ for example change name request it like this:
 - **find-service-username** : search username and find that by unique name
 - **update-color** : change service info color theme
 - **datapack** : test validate a datapack
+
+> each context has content schema except no content contexts
