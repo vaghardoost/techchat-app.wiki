@@ -2,7 +2,7 @@ This wiki is for programming services here we know about that how we can have a 
 first you need make a service inside of techchat server. service account work by email and if you have email you can go <a href="http://103.215.221.139:3000/" target="_blank">service manager</a> and register a new service.this is not only way to register a new service you can use your own code and connect to server then login and do settings.
 after that server see your request and send an email to your email address and that contain an id and a token.
 
-your service account have 3 properties
+service account have 3 properties
 
 - Email
 - ID
