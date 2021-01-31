@@ -1,5 +1,5 @@
 
-Techchat Application Create By Farhang Vaghardoost
+Techchat Application Create By Farhang Vaghardoost (فرهنگ وقردوست)
 
 This App Have Some Page Inside Of Self Called **Service** And Services May Be A Store Or Blogging System Or Anything Else
 
