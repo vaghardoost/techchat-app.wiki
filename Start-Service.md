@@ -1,12 +1,11 @@
-This wiki is for programming services here we know about that how we can have a service!
-first you need make a service inside of techchat server. service account work by email and if you have email you can go <a href="http://103.215.221.139:3000/" target="_blank">service manager</a> and register a new service.this is not only way to register a new service you can use your own code and connect to server then login and do settings.
+first of all you need make a service inside of techchat server. service account work by email and if you have email you can go <a href="http://103.215.221.139:3000/" target="_blank">service manager</a> and register a new service.this is not only way to register a new service you can use your own code and connect to server then login and do settings.
 after that server see your request and send an email to your email address and that contain an id and a token.
 
 service account have 3 properties
 
-- Email
-- ID
-- Token
+- **Email**
+- **ID**
+- **Token**
 
 service **ID** is public and all messaging between the service and the server is done with ID. service **Email** is little secret and use for redirecting message between services, and service **Token** is secret and it's like password of service.
 
@@ -34,17 +33,17 @@ after setup security a code emit "start-service" with thease content
 if id and token was true then server request back
 ```
 {
-  context: 'start-service',
-  result: true,
-  message: 'connect to service successful',
-  content: {
-    id: 100001,
-    token: '0b25b8cd85685185a6ae08a0b555d52fd56c6babc8d39c7910',
-    email: 'example@mailserver.com',
-    description: 'this is new lego service',
-    name: 'lego service',
-    username: null,
-    redirect: []
+  "context": "start-service",
+  "result": true,
+  "message": "connect to service successful",
+  "content": {
+    "id": 100001,
+    "token": "0b25b8cd85685185a6ae08a0b555d52fd56c6babc8d39c7910",
+    "email": "example@mailserver.com",
+    "description": "this is new lego service",
+    "name": "lego service",
+    "username": null,
+    "redirect": []
   }
 }
 ```
