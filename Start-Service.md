@@ -11,8 +11,8 @@ service **ID** is public and all messaging between the service and the server is
 
 ## Connect Codes To Service
 For connecting to server first need setup security after that has 2 way
-- login
-- start service
+- **login**
+- **start service**
 
 The login was described above.start service meaning code connected to service and can recieve data, process, and send data.if a code start a service in fact no another code can start the same service again.but another code and do login.
 
