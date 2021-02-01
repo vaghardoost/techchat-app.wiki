@@ -28,10 +28,10 @@ for example change name request it like this:
 ```
 ## context
 - **redirect** : redirect or forward all client messages to another service 
-- **redirect-release** : if this service redirected to another service release the service
-- **redirect-list** : list of services redirected to this service (no content)
+- **redirect-release** : if this service redirected to another service release the service _(no content)_
+- **redirect-list** : list of services redirected to this service _(no content)_
 - **redirect-remove** :  remove a redirected service to this service
-- **retoken** : change service token (no content)
+- **retoken** : change service token _(no content)_
 - **update-description** : change service info descrption
 - **update-name** : change service info name
 - **update-username** : change service info unique name
