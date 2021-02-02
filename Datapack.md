@@ -31,7 +31,7 @@ Every content has a property called **"link"**.value of this property is id of a
     "properties":{
         "id":{"type":"string"},
         "text":{"type":"string"},
-        "link":{"type":"string"}
+        "link":{"type":"number"}
     },
     "additionalProperties":false,
     "required":["caption"]
